@@ -1,0 +1,9 @@
+[submodule "inventory-service"]
+	path = inventory-service
+	url = https://github.com/davismarciel/inventory-service.git
+[submodule "invoice-api"]
+	path = invoice-api
+	url = https://github.com/davismarciel/invoice-api.git
+[submodule "invoice-frontend"]
+	path = invoice-frontend
+	url = https://github.com/davismarciel/invoice-frontend.git
